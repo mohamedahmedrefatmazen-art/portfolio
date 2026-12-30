@@ -1,0 +1,113 @@
+{
+  "email": "mohammedahmed.refaat@gmail.com",
+  "github": "https://github.com/mohamedahmedrefatmazen-art",
+  "linkedin": "https://www.linkedin.com/in/mohammed-refaat-60b43324a",
+  "photo": "files/me.jpeg",
+  "resume": "",
+  "about": {
+    "en": "I'm a front-end developer who enjoys writing code by hand and making things people actually use. I work mainly in Angular and TypeScript, with interfaces that have to feel right in both Arabic and English: payment flows, carts, forms, and the loading and error states around them. Alongside that, I build AI tools that plan, write and check code.",
+    "ar": "أنا مطوّر واجهات أمامية أحب كتابة الكود بيدي وبناء أشياء يستخدمها الناس فعلًا. أعمل أساسًا بـ Angular وTypeScript على واجهات يجب أن تكون سليمة بالعربية والإنجليزية: مسارات دفع وسلات شراء ونماذج، وما حولها من حالات تحميل وخطأ. وإلى جانب ذلك أبني أدوات ذكاء اصطناعي تخطط للكود وتكتبه وتفحصه."
+  },
+  "projects": [
+    {
+      "name": "AI Project Engineer",
+      "screen": "plan",
+      "image": "",
+      "link": "",
+      "description": {
+        "en": "A TypeScript tool that turns requirements into a reviewed plan, builds from it, then checks the real files and repairs what is missing.",
+        "ar": "أداة بـ TypeScript تحوّل المتطلبات إلى خطة تُراجع، ثم تنفّذها وتفحص الملفات الناتجة وتصلح الناقص."
+      }
+    },
+    {
+      "name": "Amon",
+      "screen": "terminal",
+      "image": "",
+      "link": "",
+      "description": {
+        "en": "My own coding agent for the command line. It runs commands, and writes and edits code.",
+        "ar": "وكيل برمجة شخصي يعمل من سطر الأوامر: ينفّذ الأوامر ويكتب الكود ويعدّله."
+      }
+    },
+    {
+      "name": "Payments in Angular",
+      "screen": "payments",
+      "image": "",
+      "link": "",
+      "description": {
+        "en": "Payment and donation screens I built at work: a shared card form, amount picker, gifting, and one result dialog for success, failure and pending.",
+        "ar": "شاشات دفع وتبرع بنيتها في عملي: نموذج بطاقة مشترك، واختيار مبلغ، وإهداء، ونافذة نتيجة واحدة للنجاح والفشل والانتظار."
+      }
+    },
+    {
+      "name": "Angular agent skills",
+      "screen": "skills",
+      "image": "",
+      "link": "",
+      "description": {
+        "en": "Instructions that let an AI agent build Angular components from user stories, review code, and compare the result with Figma.",
+        "ar": "تعليمات تجعل وكيل الذكاء الاصطناعي يبني مكوّنات Angular من قصص المستخدم ويراجع الكود ويقارنه بـ Figma."
+      }
+    },
+    {
+      "name": "Manara",
+      "screen": "manara",
+      "image": "",
+      "link": "",
+      "description": {
+        "en": "A knowledge assistant designed to run on an internal server, so decision makers can search their own data. Early stage, with a teammate.",
+        "ar": "مساعد معرفي مصمم للعمل على خادم داخلي ليبحث صنّاع القرار في بياناتهم. في مرحلة مبكرة، مع زميل."
+      }
+    }
+  ],
+  "experience": [
+    {
+      "title": {
+        "en": "2P Perfect Presentation",
+        "ar": "2P Perfect Presentation"
+      },
+      "spine": "2P",
+      "color": "#8c2a3e",
+      "description": {
+        "en": "Junior front-end developer, October to December 2026. Angular apps on the DGA design system.",
+        "ar": "مطوّر واجهات أمامية، أكتوبر إلى ديسمبر 2026. تطبيقات Angular على نظام تصميم DGA."
+      }
+    },
+    {
+      "title": {
+        "en": "Flora, Qatar",
+        "ar": "Flora، قطر"
+      },
+      "spine": "FLORA",
+      "color": "#1f6f78",
+      "description": {
+        "en": "Angular front-end developer, internship.",
+        "ar": "تدريب كمطوّر واجهات أمامية بـ Angular."
+      }
+    },
+    {
+      "title": {
+        "en": "ITI",
+        "ar": "ITI"
+      },
+      "spine": "ITI",
+      "color": "#b0701a",
+      "description": {
+        "en": "Full-stack web development, MEARN track.",
+        "ar": "تطوير الويب المتكامل، مسار MEARN."
+      }
+    },
+    {
+      "title": {
+        "en": "ALX",
+        "ar": "ALX"
+      },
+      "spine": "ALX",
+      "color": "#3d4f8f",
+      "description": {
+        "en": "Software engineering track.",
+        "ar": "مسار هندسة البرمجيات."
+      }
+    }
+  ]
+}

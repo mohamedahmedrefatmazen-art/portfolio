@@ -1,0 +1,53 @@
+import { Lang } from './content.model';
+
+const en = {
+  name: "Mohamed Refaat",
+  intro: "Front-end developer in Cairo. I build Angular apps in Arabic and English, and AI tools that help developers. Come and look around my desk.",
+  seeProjects: "See my projects",
+  contactMe: "Contact me",
+  navAbout: "About",
+  navProjects: "Projects",
+  navExperience: "Experience",
+  navResume: "Resume",
+  navContact: "Contact",
+  otherLanguage: "العربية",
+  aboutTitle: "Hi, I'm Mohamed",
+  projectsTitle: "My projects",
+  illustration: "The screen shows an illustration of the project.",
+  openProject: "Open project",
+  experienceTitle: "Experience and training",
+  resumeTitle: "My resume",
+  resumeText: "Angular, TypeScript, Tailwind CSS, Angular Material and Figma on the front end. Node.js, Express and MongoDB on the back end. Education: civil engineering.",
+  downloadResume: "Download resume",
+  contactTitle: "Let's work together",
+  contactText: "I'm open to Angular and front-end roles, and to freelance work.",
+  noLinks: "Contact links are being added.",
+  loadFailed: "The site content could not load. Refresh the page to try again.",
+};
+
+const ar: typeof en = {
+  name: "محمد رفعت",
+  intro: "مطوّر واجهات أمامية من القاهرة. أبني تطبيقات Angular بالعربية والإنجليزية، وأدوات ذكاء اصطناعي تساعد المطوّرين. تفضّل إلى مكتبي.",
+  seeProjects: "شاهد مشاريعي",
+  contactMe: "تواصل معي",
+  navAbout: "عني",
+  navProjects: "المشاريع",
+  navExperience: "الخبرة",
+  navResume: "السيرة الذاتية",
+  navContact: "تواصل",
+  otherLanguage: "English",
+  aboutTitle: "أهلًا، أنا محمد",
+  projectsTitle: "مشاريعي",
+  illustration: "الشاشة تعرض رسمًا توضيحيًا للمشروع.",
+  openProject: "افتح المشروع",
+  experienceTitle: "خبرتي ودراستي",
+  resumeTitle: "سيرتي الذاتية",
+  resumeText: "Angular وTypeScript وTailwind CSS وAngular Material وFigma للواجهات. Node.js وExpress وMongoDB للخلفية. التعليم: الهندسة المدنية.",
+  downloadResume: "حمّل السيرة الذاتية",
+  contactTitle: "لنعمل معًا",
+  contactText: "متاح لوظائف Angular والواجهات الأمامية، وللعمل الحر.",
+  noLinks: "تُضاف روابط التواصل قريبًا.",
+  loadFailed: "تعذّر تحميل محتوى الموقع. حدّث الصفحة وحاول مجددًا.",
+};
+
+export const UI_TEXT: Record<Lang, typeof en> = { en, ar };
